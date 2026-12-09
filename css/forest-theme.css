@@ -1,0 +1,481 @@
+:root {
+  --cream: #f2e9d9;
+  --paper: #fcf6eb;
+  --ink: #183b2c;
+  --green: #123d2c;
+  --green-dark: #09291e;
+  --lime: #d1ddaa;
+  --muted: #626757;
+  --line: #d8ceb9;
+  --orange: #ecaa6b;
+  --orange-light: #f5c696;
+  --rust: #98501f;
+  --sage: #dfe4cf;
+  --sand: #e9d8bb;
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Plus Jakarta Sans', sans-serif;
+  --heading: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  background: radial-gradient(ellipse at 100% 16%, #ddc49a25, transparent 45%), var(--cream);
+}
+
+h1, h2 {
+  font-weight: 500;
+  letter-spacing: -1.8px;
+}
+
+em {
+  color: var(--rust);
+}
+
+.brand-dot, .xp-star {
+  color: var(--orange);
+}
+
+.eyebrow {
+  color: #6f522f;
+}
+
+.text-link {
+  color: var(--green);
+}
+
+.button {
+  box-shadow: 0 3px 0 #09291e12;
+}
+
+.button-lime, .header-actions .button {
+  background: var(--orange);
+  color: var(--green-dark);
+}
+
+.button-lime:hover, .header-actions .button:hover {
+  background: var(--orange-light);
+}
+
+.button-outline {
+  border-color: #b7af94;
+}
+
+.button-outline:hover {
+  background: var(--sand);
+}
+
+.site-header {
+  background: #123d2cfa;
+  color: var(--paper);
+  border-bottom-color: #ecaa6b30;
+}
+
+.site-header .brand svg path:last-child {
+  stroke: var(--green);
+}
+
+.main-nav a {
+  color: #e6e7d7;
+}
+
+.main-nav a:hover, .main-nav a.active {
+  color: var(--orange-light);
+}
+
+.main-nav a.active::after {
+  background: var(--orange);
+}
+
+.menu-toggle span {
+  background: var(--paper);
+}
+
+.hero {
+  background: var(--green-dark);
+}
+
+.hero-shade {
+  background: linear-gradient(90deg, #09291e 0%, #09291e 27%, #09291ed9 39%, #09291e40 66%, #09291e05 100%), linear-gradient(0deg, #09291e99, transparent 50%);
+}
+
+.hero h1 {
+  font-weight: 500;
+}
+
+.hero h1 em {
+  color: var(--orange-light);
+}
+
+.hero-eyebrow {
+  border-color: #ecaa6b60;
+  color: #f4d7ae;
+}
+
+.hero-eyebrow > span, .tiny-dot {
+  background: var(--orange);
+  box-shadow: 0 0 10px #ecaa6b30;
+}
+
+.hero-animal {
+  border-color: #ecaa6b55;
+  background: #123d2c90;
+}
+
+.hero-animal .little-label {
+  color: #f5c696;
+}
+
+.stats-strip {
+  border-bottom-color: #bead8c;
+}
+
+.stats-title strong {
+  color: var(--rust);
+}
+
+.stat > strong > span, .stat-spark {
+  color: #a8602d;
+}
+
+.animal-card, .challenge-card, .animal-challenge {
+  background: var(--paper);
+  border-color: #d8cbb4;
+}
+
+.animal-card:hover, .challenge-card:hover {
+  box-shadow: 0 12px 28px #3e3b2412;
+  border-color: #b89f79;
+}
+
+.animal-card:nth-child(3n + 2) .animal-card-body {
+  background: #e5e9d6;
+}
+
+.animal-card:nth-child(3n) .animal-card-body {
+  background: #f2e1c8;
+}
+
+.animal-card-body .text-link {
+  border-top-color: #cbbfa480;
+}
+
+.image-arrow {
+  background: var(--orange);
+  color: var(--green-dark);
+}
+
+.threat-section {
+  background: radial-gradient(ellipse at top right, #3b6248 0%, transparent 60%), var(--green);
+  color: var(--paper);
+  border-color: #34583e;
+}
+
+.threat-section h2 em {
+  color: var(--orange-light);
+}
+
+.threat-section .eyebrow, .threat-section .text-link, .threat-action a {
+  color: var(--orange-light);
+}
+
+.threat-section .heading-aside, .threat-card p, .threat-action {
+  color: #e0e5d4;
+}
+
+.threat-card {
+  background: #254f3c;
+  border-color: #7d997440;
+}
+
+.threat-card:nth-child(even) {
+  background: #315640;
+}
+
+.threat-card:hover, .threat-card[open] {
+  background: #3c6248;
+}
+
+.threat-card .threat-icon {
+  background: #ecaa6b;
+  color: var(--green-dark);
+  border-color: #f5c69670;
+}
+
+.threat-card:nth-child(even) .threat-icon {
+  background: #c7d5a1;
+  border-color: #dce6bd70;
+}
+
+.card-number {
+  color: #c4d0ae;
+}
+
+.threat-action {
+  border-top-color: #94aa7c50;
+}
+
+.world-teaser {
+  background: radial-gradient(ellipse at 90% 50%, #c4cdaa80, transparent 65%), #e9d8bb;
+  border-color: #cabb9a;
+}
+
+.mini-map::after {
+  border-color: #78895870;
+  box-shadow: 0 0 0 32px #6a825509, 0 0 0 64px #6a825509;
+}
+
+.teaser-note, .soft-label {
+  color: #536346;
+}
+
+.challenge-card {
+  border-top: 3px solid #75936a;
+}
+
+.challenge-card:nth-child(3n + 2) {
+  background: #f2e1c8;
+  border-top-color: #bf723b;
+}
+
+.challenge-card:nth-child(3n) {
+  background: #e2e7d3;
+  border-top-color: #3b6248;
+}
+
+.challenge-icon, .threat-icon {
+  background: #e6d4b6;
+  border-color: #cebc9a;
+  color: var(--green);
+}
+
+.challenge-card:nth-child(3n + 2) .challenge-icon {
+  background: var(--green);
+  color: var(--orange-light);
+}
+
+.challenge-reward {
+  background: #efd0a9;
+  color: #603c20;
+}
+
+.challenge-bottom, .check-line {
+  border-top-color: #cfc2a7;
+}
+
+.animal-challenge.completed, .challenge-card.completed {
+  background: #dce6ce;
+  border-color: #6d8c55;
+}
+
+.challenge-step {
+  color: #a06434;
+}
+
+.quiz-banner, .impact-panel {
+  background: radial-gradient(ellipse at right top, #3b6248, transparent 70%), var(--green-dark);
+  border: 1px solid #456449;
+}
+
+.quiz-banner .eyebrow, .impact-details .eyebrow {
+  color: var(--orange-light);
+}
+
+.quiz-banner p, .progress-caption {
+  color: #d0dcc0;
+}
+
+.quiz-decoration {
+  color: #ecaa6b12;
+}
+
+.fact-card {
+  background: #eed8b6;
+  border-color: #d3b78b;
+  border-left: 4px solid #b86b33;
+}
+
+.fact-icon, .fact-card .eyebrow {
+  color: var(--rust);
+}
+
+.fact-card p {
+  color: var(--green);
+}
+
+.site-footer {
+  background: var(--green-dark);
+  color: var(--paper);
+  border-top: 4px solid #a96636;
+}
+
+.footer-top p, .footer-top > div > span, .footer-note .eyebrow, .footer-bottom {
+  color: #c2cfb5;
+}
+
+.footer-note p {
+  color: var(--orange-light);
+}
+
+.footer-bottom {
+  border-top-color: #65835960;
+}
+
+.footer-links a:hover {
+  color: var(--orange-light);
+}
+
+.filters, .directory-note, .level-journey, .source-links {
+  background: #e4dec8;
+  border-color: #cabe9e;
+}
+
+.search-field, .select-field, .map-popup, .quiz-shell, .profile-stats > div, .reset-confirm {
+  background: var(--paper);
+  border-color: #d0c3aa;
+}
+
+.map-canvas {
+  background: #dde4cf;
+  border-color: #b3c29c;
+}
+
+.continent {
+  fill: #91aa79;
+  stroke: #dde4cf;
+}
+
+.continent:hover, .continent.selected {
+  fill: #426e4d;
+}
+
+.world-map-svg text {
+  fill: #294b32;
+}
+
+.map-marker > circle:nth-child(2) {
+  fill: #bf723b;
+  stroke: #fcf6eb;
+}
+
+.map-marker .marker-halo {
+  fill: #b86b3330;
+}
+
+.map-marker .marker-core {
+  fill: #fbe8bd;
+}
+
+.continent-tabs button {
+  border-color: #bcaf91;
+}
+
+.continent-tabs button:hover {
+  background: var(--sand);
+}
+
+.continent-tabs button.active {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--paper);
+}
+
+.progress-track > span {
+  background: var(--orange);
+}
+
+.level-icon, .result-medal {
+  border-color: #b08b59;
+}
+
+.level-icon .icon, .impact-xp > strong {
+  color: var(--orange-light);
+}
+
+.quiz-option {
+  background: #f5eddd;
+  border-color: #d5c7ac;
+}
+
+.option-letter {
+  background: #e9deca;
+  border-color: #c8bfa6;
+  color: #526449;
+}
+
+.quiz-option:hover:not(:disabled) {
+  background: #e5e9d5;
+  border-color: #6d8c55;
+}
+
+.quiz-progress > span {
+  background: #bf723b;
+}
+
+.score-ring {
+  background: conic-gradient(#bf723b var(--score), #e5dbc5 0);
+}
+
+.score-ring::before {
+  background: var(--paper);
+}
+
+.badge-card {
+  background: #e9e0cf;
+  border-color: #cdbfa5;
+  color: #636b55;
+}
+
+.badge-card.earned {
+  background: #dce6ce;
+  border-color: #95a67d;
+}
+
+.badge-icon {
+  background: #d2dbc2;
+  color: #5f7750;
+}
+
+.badge-card.earned .badge-icon, .level.unlocked > span {
+  color: var(--orange-light);
+}
+
+.profile-next {
+  background: #e7d5b5;
+}
+
+.values-grid > div {
+  border-top-color: #b59b75;
+}
+
+.values-grid .icon {
+  color: #ad6330;
+}
+
+.source-links a, .photo-credits article {
+  border-color: #cabe9e;
+}
+
+@media (max-width: 800px) {
+  .main-nav {
+    background: var(--green);
+    border-bottom-color: #ecaa6b50;
+  }
+
+  .main-nav a.active {
+    background: #31563f;
+    color: var(--orange-light);
+  }
+
+  .hero-shade {
+    background: linear-gradient(90deg, #09291efa, #09291ece 35%, #09291e26 95%), linear-gradient(0deg, #09291ec0, transparent 70%);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-shade {
+    background: linear-gradient(90deg, #09291ed9, #09291e50), linear-gradient(0deg, #09291ef5, #09291e40 90%);
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+}
